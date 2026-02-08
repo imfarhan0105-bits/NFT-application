@@ -1,5 +1,5 @@
 
-# This NFT Marketplace was made by imfarhan0105-bits during December 2025
+# This NFT Marketplace was made by imfarhan0105-bits during December 2025 (after following Angela Yu's guided tutorials)
 
 #### It is a NFT Minting and selling app made, taking inspiration from platforms like OpenSea
 
