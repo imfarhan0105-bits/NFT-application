@@ -1,13 +1,46 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
- <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width">
-    <title>OpenD</title>
-    <base href="/">
-    <link type="text/css" rel="stylesheet" href="main.css" />
- </head>
- <body>
-    <div id="root"></div>
- </body>
+<head>
+  <meta charset="UTF-8" />
+  <title>NFT Minter</title>
+  <link rel="stylesheet" href="../assets/main.css" />
+
+</head>
+<body>
+
+  <!-- Minted State -->
+  <div class="minter-container">
+    <h3>Minted!</h3>
+
+    <!-- Loader -->
+    <div class="horizontal-center">
+      <div class="lds-ellipsis">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!-- Sell Button -->
+    <div class="Chip-root Chip-clickable">
+      <span class="form-Chip-label">
+        Sell
+      </span>
+    </div>
+
+    <!-- Price Input -->
+    <input
+      placeholder="Price in DANG"
+      type="number"
+      class="price-input"
+    />
+
+    <!-- Price Label -->
+    <div class="disButtonBase-root disChip-root disChip-outlined">
+      <span class="disChip-label">23 DANG</span>
+    </div>
+  </div>
+
+</body>
 </html>
